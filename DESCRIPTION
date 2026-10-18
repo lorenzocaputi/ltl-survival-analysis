@@ -1,0 +1,22 @@
+Package: telomerelongevity
+Title: Telomere Length and the Limit of Human Lifespan
+Version: 1.0.0
+Authors@R: c(
+    person("Andrea", "Procopio", role = "aut"),
+    person("Lorenzo", "Battaglia", role = "aut"),
+    person("Lorenzo", "Caputi", role = c("aut", "cre")))
+Description: Scripts that regenerate the figures and numbers of the article
+    "There is no light at the end of the tunnel of life". Not an installable
+    package; this file lists the R packages the scripts need.
+License: MIT + file LICENSE
+Encoding: UTF-8
+Depends: R (>= 4.1)
+Imports:
+    ggplot2 (>= 3.4.0),
+    quantreg,
+    ragg,
+    readxl,
+    survival,
+    systemfonts
+Suggests:
+    testthat (>= 3.0.0)

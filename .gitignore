@@ -1,0 +1,14 @@
+# Input data is never committed (see data/README.md); only the synthetic files are.
+data/*
+!data/README.md
+!data/synthetic/
+
+# Figures with individual subjects (LTL_SHOW_POINTS=1)
+figures/local/
+
+.Rhistory
+.RData
+.Rproj.user/
+renv/library/
+renv/staging/
+.DS_Store
