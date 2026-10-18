@@ -64,9 +64,10 @@ save_figure(function(mode) fig_density(ltl, quartiles, mode, note), "density-ts-
 if (config$show_points) {
   # Individual subjects: for local inspection only; figures/local/ is git-ignored.
   pts <- ltl[c("age", "ts")]
-  save_figure(function(mode) fig_tunnel(groups, bounds, mode, note, points = pts),
+  local_note <- "Local figure with individual subjects (LTL_SHOW_POINTS=1): not for publication."
+  save_figure(function(mode) fig_tunnel(groups, bounds, mode, local_note, points = pts),
               "tunnel-of-life-points", dir = config$local_dir, height = 4.9)
-  save_figure(function(mode) fig_loess(curve, groups, mode, note, points = pts),
+  save_figure(function(mode) fig_loess(curve, groups, mode, local_note, points = pts),
               "loess-ts-by-age-points", dir = config$local_dir)
 }
 
