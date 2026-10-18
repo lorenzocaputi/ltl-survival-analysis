@@ -79,7 +79,8 @@ loess_curve <- function(age, ts, span = 1, n_grid = 200) {
 }
 
 # Five-year age groups, summarised by quantiles and the mean with its 95% interval.
-age_group_summary <- function(age, ts, breaks = c(65, 70, 75, 80, 85, 90, 95, 100, Inf)) {
+# Ages 95 and over form one group, so that no group is smaller than 20 people.
+age_group_summary <- function(age, ts, breaks = c(65, 70, 75, 80, 85, 90, 95, Inf)) {
   bin <- findInterval(age, breaks)
   rows <- lapply(seq_len(length(breaks) - 1), function(i) {
     v <- ts[bin == i]

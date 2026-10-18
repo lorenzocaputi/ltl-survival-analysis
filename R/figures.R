@@ -39,7 +39,7 @@ fig_km <- function(km, mode, source_note) {
 
 fig_loess <- function(curve, groups, mode, source_note, points = NULL) {
   p <- palettes[[mode]]
-  keys <- c(loess = "LOESS fit, span 1, with 95% band", means = "Mean of each 5-year age group, 95% interval")
+  keys <- c(loess = "LOESS fit, span 1, with 95% band", means = "Mean of each age group (5 years, 95+ pooled), 95% interval")
   g <- ggplot() +
     geom_ribbon(data = curve, aes(age, ymin = lower, ymax = upper), fill = p$series[1], alpha = 0.12)
   if (!is.null(points)) {
@@ -102,8 +102,8 @@ fig_tunnel <- function(groups, bounds, mode, source_note, points = NULL) {
     coord_cartesian(ylim = c(0.12, 6)) +
     labs(title = "The tunnel of life",
          subtitle = paste0(
-           "Telomere length (T/S, log scale) by age. Bars: 5th–95th and 25th–75th percentiles of each 5-year group,\n",
-           "dot = median. Lines: quantile regressions of log T/S on age, fitted on this sample."),
+           "Telomere length (T/S, log scale) by age. Bars: 5th–95th and 25th–75th percentiles of each 5-year group\n",
+           "(95+ pooled), dot = median. Lines: quantile regressions of log T/S on age, fitted on this sample."),
          x = "Age at measurement (years)", y = "Telomere length (T/S ratio)", caption = source_note) +
     guides(colour = guide_legend(nrow = 1)) +
     theme_ltl(mode)

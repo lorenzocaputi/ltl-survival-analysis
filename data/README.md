@@ -23,7 +23,7 @@ The two `crocco2021_*` tables come from the study behind Crocco P, De Rango F, D
 So in this repository:
 
 - the files themselves are never committed (`.gitignore` blocks everything in `data/` except this README and `synthetic/`);
-- committed figures and `results/*.csv` contain summaries only: Kaplan–Meier curves, a LOESS curve, density curves, group means and percentiles of 5-year age groups. No figure shows an individual subject;
+- committed figures and `results/*.csv` contain summaries only: Kaplan–Meier curves, a LOESS curve, density curves, group means and percentiles of 5-year age groups (ages 95 and over pooled, so every group has at least 20 people). No figure shows an individual subject;
 - `LTL_SHOW_POINTS=1 make figures` also draws every subject, for local inspection, into `figures/local/`, which is git-ignored.
 
 To rerun the analysis, ask the Calabria group (corresponding author of Crocco et al. 2021) for access.
