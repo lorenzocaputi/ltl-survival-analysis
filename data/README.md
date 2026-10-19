@@ -4,8 +4,8 @@ Only `synthetic/` is committed. None of the real inputs may be redistributed, so
 
 | File | Contents | Source | In this repo |
 |---|---|---|---|
-| `crocco2021_ltl` | 516 people aged 65 to 106: telomere length as a T/S ratio, age, sex, vital status at the end of follow-up, months of follow-up | Crocco et al. (2021), University of Calabria | No: covered by a confidentiality agreement (below) |
-| `crocco2021_followup` | 36 people whose telomeres were measured twice, about seven years apart | same study | No: same agreement |
+| `crocco2021_ltl` | 516 people aged 65 to 106: telomere length as a T/S ratio, age, sex, vital status at the end of follow-up, months of follow-up | Crocco et al. (2021), University of Calabria | No: confidential (below) |
+| `crocco2021_followup` | 36 people whose telomeres were measured twice, six to eight years apart | same study | No: confidential |
 | `idl_deaths_105plus` | International Database on Longevity, deaths at 105 or older, all countries (18,959 records, downloaded April 2024) | Ined | No: the terms of use forbid passing the data on |
 
 The readers in `R/data.R` check for these columns:
@@ -16,9 +16,9 @@ The readers in `R/data.R` check for these columns:
 
 `synthetic/` holds files with exactly these layouts, written by `analysis/make_synthetic.R` from simple made-up models. `make check` runs everything on them; their figures and numbers mean nothing.
 
-## Telomere data: confidentiality agreement
+## Telomere data
 
-The two `crocco2021_*` tables come from the study behind Crocco P, De Rango F, Dato S, Rose G, Passarino G (2021), "Telomere length as a function of age at population level parallels human survival curves", *Aging* 13(1), 204–218, https://doi.org/10.18632/aging.202498. The three authors of the article signed a confidentiality agreement with the Department of Biology, Ecology and Earth Sciences of the University of Calabria in 2024. Under it the data stay the property of the University of Calabria and may not be published or presented without the consent of G. Passarino, G. Rose and P. Crocco.
+The two `crocco2021_*` tables come from the study behind Crocco P, De Rango F, Dato S, Rose G, Passarino G (2021), "Telomere length as a function of age at population level parallels human survival curves", *Aging* 13(1), 204–218, https://doi.org/10.18632/aging.202498. They were shared with the authors of the article by the Department of Biology, Ecology and Earth Sciences of the University of Calabria under a confidentiality agreement, and they remain the property of the University of Calabria.
 
 So in this repository:
 

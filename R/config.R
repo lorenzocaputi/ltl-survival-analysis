@@ -52,9 +52,6 @@ using_synthetic <- function() {
 
 source_note <- function(kind = c("ltl", "idl")) {
   kind <- match.arg(kind)
-  if (using_synthetic()) return("Synthetic data (data/synthetic/), not the study data.")
-  switch(kind,
-    ltl = "Data: Crocco et al. 2021, Aging 13(1), Calabria sample. Summaries only; no individual subjects shown.",
-    idl = "Data: International Database on Longevity (Ined), extract of April 2024."
-  )
+  # Figures of the real data carry no note: their sources are in the README captions.
+  if (using_synthetic()) "Synthetic data (data/synthetic/), not the study data." else NULL
 }
